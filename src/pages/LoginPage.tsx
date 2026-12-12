@@ -13,7 +13,7 @@ export default function LoginPage(): JSX.Element {
       }}
     >
       <h1>登录会员空间工作台</h1>
-      <p className="login-sub">演示环境：账号密码为占位表单，提交后直接进入工作台。</p>
+      <p className="login-sub">演示环境：任意账号密码可直接进入工作台（示例表单）。</p>
       <label className="form-item">
         <span>账号</span>
         <Input defaultValue="demo.operator" />
