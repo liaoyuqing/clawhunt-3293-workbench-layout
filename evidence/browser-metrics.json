@@ -1,6 +1,6 @@
 {
   "build": "reused",
-  "generated_at": "2026-12-12T05:46:42.991Z",
+  "generated_at": "2026-12-12T06:04:43.417Z",
   "shots": [
     {
       "file": "evidence/screenshots/desktop-1440.png",
@@ -12,7 +12,7 @@
       "contentPaddingLeft": 24,
       "breadcrumbItems": 1,
       "footerVersion": "版本 v1.0.0",
-      "footerBuildTime": "构建于 2026-12-12 05:46 UTC",
+      "footerBuildTime": "构建于 2026-12-12 06:04 UTC",
       "documentWidth": 1440,
       "viewportWidth": 1440,
       "requests": [
@@ -32,7 +32,7 @@
       "contentPaddingLeft": 24,
       "breadcrumbItems": 1,
       "footerVersion": "版本 v1.0.0",
-      "footerBuildTime": "构建于 2026-12-12 05:46 UTC",
+      "footerBuildTime": "构建于 2026-12-12 06:04 UTC",
       "documentWidth": 1024,
       "viewportWidth": 1024,
       "requests": [
@@ -52,7 +52,7 @@
       "contentPaddingLeft": 24,
       "breadcrumbItems": 1,
       "footerVersion": "版本 v1.0.0",
-      "footerBuildTime": "构建于 2026-12-12 05:46 UTC",
+      "footerBuildTime": "构建于 2026-12-12 06:04 UTC",
       "documentWidth": 768,
       "viewportWidth": 768,
       "requests": [
@@ -73,7 +73,7 @@
       "contentPaddingLeft": 24,
       "breadcrumbItems": 0,
       "footerVersion": "版本 v1.0.0",
-      "footerBuildTime": "构建于 2026-12-12 05:46 UTC",
+      "footerBuildTime": "构建于 2026-12-12 06:04 UTC",
       "documentWidth": 375,
       "viewportWidth": 375,
       "requests": [
