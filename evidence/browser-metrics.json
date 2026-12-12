@@ -1,0 +1,87 @@
+{
+  "build": "reused",
+  "generated_at": "2026-12-12T05:37:45.995Z",
+  "shots": [
+    {
+      "file": "evidence/screenshots/desktop-1440.png",
+      "width": 1440,
+      "height": 900,
+      "pageErrors": [],
+      "sidebarWidth": 232,
+      "headerHeight": 64,
+      "contentPaddingLeft": 24,
+      "breadcrumbItems": 1,
+      "footerVersion": "版本 v1.0.0",
+      "footerBuildTime": "构建于 2026-12-12 05:36 UTC",
+      "documentWidth": 1440,
+      "viewportWidth": 1440,
+      "requests": [
+        {
+          "url": "/api/v1/workbench/summary",
+          "siteId": "site-0001"
+        }
+      ]
+    },
+    {
+      "file": "evidence/screenshots/laptop-1024.png",
+      "width": 1024,
+      "height": 800,
+      "pageErrors": [],
+      "sidebarWidth": 232,
+      "headerHeight": 64,
+      "contentPaddingLeft": 24,
+      "breadcrumbItems": 1,
+      "footerVersion": "版本 v1.0.0",
+      "footerBuildTime": "构建于 2026-12-12 05:36 UTC",
+      "documentWidth": 1024,
+      "viewportWidth": 1024,
+      "requests": [
+        {
+          "url": "/api/v1/workbench/summary",
+          "siteId": "site-0001"
+        }
+      ]
+    },
+    {
+      "file": "evidence/screenshots/tablet-768.png",
+      "width": 768,
+      "height": 900,
+      "pageErrors": [],
+      "sidebarWidth": 64,
+      "headerHeight": 64,
+      "contentPaddingLeft": 24,
+      "breadcrumbItems": 1,
+      "footerVersion": "版本 v1.0.0",
+      "footerBuildTime": "构建于 2026-12-12 05:36 UTC",
+      "documentWidth": 768,
+      "viewportWidth": 768,
+      "requests": [
+        {
+          "url": "/api/v1/workbench/summary",
+          "siteId": "site-0001"
+        }
+      ]
+    },
+    {
+      "file": "evidence/screenshots/mobile-375.png",
+      "width": 375,
+      "height": 812,
+      "drawer": true,
+      "pageErrors": [],
+      "sidebarWidth": 260,
+      "headerHeight": 64,
+      "contentPaddingLeft": 24,
+      "breadcrumbItems": 0,
+      "footerVersion": "版本 v1.0.0",
+      "footerBuildTime": "构建于 2026-12-12 05:36 UTC",
+      "documentWidth": 375,
+      "viewportWidth": 375,
+      "requests": [
+        {
+          "url": "/api/v1/workbench/summary",
+          "siteId": "site-0001"
+        }
+      ]
+    }
+  ]
+}

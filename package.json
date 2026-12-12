@@ -1,0 +1,41 @@
+{
+  "name": "member-space-workbench-layout",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "会员空间平台工作台外壳：BasicLayout / BlankLayout（侧边导航、顶栏、面包屑、头像菜单、空间切换、响应式折叠）",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview --port 4173 --strictPort",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run --reporter=verbose",
+    "test:json": "vitest run --reporter=json --outputFile=evidence/vitest-report.json",
+    "evidence:screenshots": "node scripts/screenshots.mjs",
+    "evidence:states": "node scripts/ac-states.mjs",
+    "verify": "npm run typecheck && npm run test && npm run build && npm run evidence:screenshots && npm run evidence:states"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^6.28.0",
+    "tdesign-icons-react": "^0.6.0",
+    "tdesign-react": "^1.11.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.55.0",
+    "@testing-library/jest-dom": "^6.6.3",
+    "@testing-library/react": "^16.1.0",
+    "@testing-library/user-event": "^14.5.2",
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "@vitejs/plugin-react": "^4.3.4",
+    "jsdom": "^25.0.1",
+    "typescript": "^5.6.3",
+    "vite": "^5.4.11",
+    "vitest": "^2.1.8"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

@@ -1,0 +1,37 @@
+$ npm test -- --reporter=verbose
+
+> member-space-workbench-layout@1.0.0 test
+> vitest run --reporter=verbose --reporter=verbose
+
+
+ RUN  v2.1.9 .
+
+ ✓ tests/layout-metrics.test.tsx > 外壳尺寸常量 > 侧栏 232/64、顶栏 64、内容内边距 24、断点 1024/768
+ ✓ tests/header-slots.test.tsx > registerHeaderSlot 顶栏插槽 > 注册后立即渲染，注销后移除
+ ✓ tests/responsive.test.tsx > 响应式导航 > 900px（<1024）自动折叠，不出现汉堡
+ ✓ tests/layout-metrics.test.tsx > BasicLayout 结构 > 顶栏、内容区、页脚、页面标题区齐备
+ ✓ tests/layout-metrics.test.tsx > BasicLayout 结构 > 页脚展示构建版本与构建时间
+ ✓ tests/header-slots.test.tsx > registerHeaderSlot 顶栏插槽 > search 插槽替换默认搜索框，⌘K 提示仍在
+ ✓ tests/header-slots.test.tsx > registerHeaderSlot 顶栏插槽 > 重复注册同名插槽以最后一次为准
+ ✓ tests/ac1-collapse.test.tsx > AC1 折叠导航后刷新仍为折叠 > 点击折叠按钮：侧栏 232px → 64px，并把状态写入 localStorage 413ms
+ ✓ tests/ac1-collapse.test.tsx > AC1 折叠导航后刷新仍为折叠 > 重新挂载（等价于刷新）后仍为折叠
+ ✓ tests/ac1-collapse.test.tsx > AC1 折叠导航后刷新仍为折叠 > 未折叠时刷新保持展开
+ ✓ tests/responsive.test.tsx > 响应式导航 > 600px（<768）导航改为抽屉，汉堡打开抽屉
+ ✓ tests/ac3-site-switch.test.tsx > AC3 切换空间后下一个请求使用新的 X-Site-Id > 切换后重新请求，请求头为 site-0002 535ms
+ ✓ tests/layout-metrics.test.tsx > BasicLayout 结构 > 页面操作区由页面通过 PageActions 注入
+ ✓ tests/responsive.test.tsx > 响应式导航 > 375px 下仍可用抽屉导航
+ ✓ tests/layout-metrics.test.tsx > BasicLayout 结构 > 用户菜单包含个人设置/语言/主题/退出 365ms
+ ✓ tests/ac2-breadcrumb.test.tsx > AC2 三级嵌套路由面包屑 > 显示 3 级，且每级可点击返回 759ms
+ ✓ tests/ac3-site-switch.test.tsx > AC3 切换空间后下一个请求使用新的 X-Site-Id > 切换空间后本地偏好保留，重新挂载仍用新空间
+ ✓ tests/layout-metrics.test.tsx > BlankLayout 空白布局 > 登录页走 BlankLayout，保留品牌与版本页脚
+ ✓ tests/layout-metrics.test.tsx > BlankLayout 空白布局 > 未匹配路由展示 404 且仍用 BlankLayout
+ ✓ tests/ac2-breadcrumb.test.tsx > AC2 三级嵌套路由面包屑 > 四级路由显示 4 级
+ ✓ tests/ac2-breadcrumb.test.tsx > AC2 三级嵌套路由面包屑 > 超过 4 级时保留首级与末 3 级
+
+ Test Files  6 passed (6)
+      Tests  21 passed (21)
+   Start at  13:36:05
+   Duration  49.07s (transform 18.22s, setup 4.08s, collect 204.34s, tests 4.15s, environment 22.27s, prepare 4.26s)
+
+
+EXIT=0

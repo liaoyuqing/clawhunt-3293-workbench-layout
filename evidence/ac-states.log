@@ -1,0 +1,29 @@
+﻿$ node scripts/ac-states.mjs
+[PASS] AC1 初始展开宽度 232px · sidebar=232px
+[PASS] AC1 折叠后宽度 64px · sidebar=64px
+[PASS] AC1 折叠状态写入 localStorage · value=1
+[PASS] AC1 刷新后仍为折叠 64px · sidebar=64px
+[PASS] AC2 面包屑为 3 级 · items=["资源对接","供应商库","供应商详情"]
+[PASS] AC2 三级文案正确 · 资源对接|供应商库|供应商详情
+[PASS] AC2 第 1 级点击返回资源对接
+[PASS] AC2 第 2 级点击返回供应商库
+[PASS] AC2 供应商列表渲染 · rows=6
+[PASS] AC2 第 3 级点击停留在当前页
+[PASS] AC3 初次请求 X-Site-Id=site-0001 · ["site-0001"]
+[PASS] AC3 切换后请求 X-Site-Id=site-0002 · calls=["site-0001","site-0002"]
+[PASS] AC3 空间写入 localStorage · value=site-0002
+[PASS] AC3 顶栏空间名切换为前滩会员空间 · name=前滩会员空间
+[PASS] AC3 页面数据按新空间刷新（会员企业 85） · stat-grid 含 85
+[PASS] AC3 刷新后仍使用新空间
+[PASS] AC4 1440px 侧栏宽度 232px · sidebar=232px
+[PASS] AC4 1440px 无汉堡
+[PASS] AC4 1024px 侧栏宽度 232px · sidebar=232px
+[PASS] AC4 1024px 无汉堡
+[PASS] AC4 768px 侧栏宽度 64px · sidebar=64px
+[PASS] AC4 768px 无汉堡
+[PASS] AC4 375px 无固定侧栏
+[PASS] AC4 375px 汉堡打开抽屉
+[PASS] AC4 抽屉内渲染导航
+RESULT=pass failures=0
+
+EXIT=0

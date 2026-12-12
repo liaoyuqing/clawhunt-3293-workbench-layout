@@ -1,0 +1,8 @@
+﻿$ node scripts/screenshots.mjs
+[ok] desktop-1440 1440x900 sidebar=232px header=64px contentPadding=24px breadcrumbs=1
+[ok] laptop-1024 1024x800 sidebar=232px header=64px contentPadding=24px breadcrumbs=1
+[ok] tablet-768 768x900 sidebar=64px header=64px contentPadding=24px breadcrumbs=1
+[ok] mobile-375 375x812 sidebar=260px header=64px contentPadding=24px breadcrumbs=0 drawer=open
+[ok] 截图 4 张，指标写入 evidence/browser-metrics.json
+
+EXIT=0

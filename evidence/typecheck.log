@@ -1,0 +1,7 @@
+﻿$ npm run typecheck
+
+> member-space-workbench-layout@1.0.0 typecheck
+> tsc --noEmit
+
+
+EXIT=0
