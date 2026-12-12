@@ -7,7 +7,7 @@ Vite + React 18 + TypeScript + TDesign React 的可运行宿主工程，交付�
 ## 快速开始
 
 ```bash
-npm install
+npm ci            # 按 package-lock.json 安装（复现用；首次安装也可 npm install）
 npm run dev        # 开发服务器（默认 5173 端口）
 npm run build      # 生产构建，产物在 dist/
 npm run preview    # 预览构建产物（4173 端口）
@@ -78,6 +78,7 @@ evidence/     测试与浏览器证据（日志、JSON、截图）
 
 | 文件 | 内容 |
 | --- | --- |
+| `evidence/npm-ci.log` | `npm ci` 真实安装输出（255 个包，退出码 0） |
 | `evidence/vitest.log` | `npm test` 原始输出（21 passed） |
 | `evidence/typecheck.log` | `npm run typecheck` 退出码 0 |
 | `evidence/build.log` | `npm run build` 体积输出 |
